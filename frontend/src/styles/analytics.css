@@ -1,0 +1,388 @@
+.analytics-page {
+    padding: 25px;
+    color: #ffffff;
+}
+
+.analytics-title {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.analytics-section {
+    margin-bottom: 40px;
+}
+
+.analytics-section h2 {
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.analytics-card {
+    background: #0f172a;
+    border: 1px solid #1e293b;
+    border-radius: 10px;
+    padding: 18px;
+    transition: all 0.2 ease;
+}
+
+.analytics-card:hover {
+    border-color: #3b82f6;
+    transform: translateY(-2px);
+}
+
+.anomaly {
+    border-color: #ef4444;
+}
+
+.analytics-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.analytics-table th {
+    text-align: left;
+    padding: 8px 6px;
+    color: #9ca3af;
+    font-weight: 500;
+    border-bottom: 1px solid #1f2937;
+}
+
+.analytics-table td {
+    padding: 8px 6px;
+    border-bottom: 1px solid #1f2937;
+}
+
+/* Wrap long IPv6 addresses */
+.analytics-table td.ip-cell {
+    max-width: 180px;
+    word-break: break-all;
+    line-height: 1.3;
+}
+
+/* Attempts column alignment */
+.analytics-table td.count-cell {
+    text-align: center;
+    font-weight: 600;
+    color: #38bdf8;
+}
+
+/* Row hover effect */
+.analytics-table tbody tr:hover {
+    background-color: rgba(59, 130, 246, 0.08);
+    transition: background 0.2s ease;
+}
+
+.analytics-card h3 {
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Protocol Charts*/
+
+.protocol-legend {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 12px;
+    flex-wrap: wrap;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+}
+
+.legend-color {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+}
+
+.legend-text {
+    color: #cbd5f5;
+}
+
+/* Temporal Layout */
+
+.temporal-row-full {
+    margin-bottom: 20px;
+}
+
+.temporal-row-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+/* Attack Heatmap*/
+.heatmap-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.heatmap-row {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.heatmap-day {
+    width: 40px;
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+.heatmap-cell {
+    width: 12px;
+    height: 12px;
+    border-radius: 2px;
+}
+
+/* IP Intelligence */
+.ip-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.ip-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 4px;
+    cursor: pointer;
+    border-bottom: 1px solid #1f2937;
+}
+
+.ip-row:hover {
+    background: #020617;
+}
+
+.intel-card {
+    position: relative;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 12px;
+    background: #020617;
+}
+
+.intel-close {
+    position: absolute;
+    right: 8px;
+    top: 6px;
+    border: none;
+    background: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.intel-card {
+    position: relative;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 16px;
+    background: #020617;
+}
+
+.intel-section {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid #1f2937;
+}
+
+.intel-section h4 {
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #60a5fa;
+}
+
+.intel-close {
+    position: absolute;
+    top: 8px;
+    right: 10px;
+    border: none;
+    background: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* Attack Correlation */
+.correlation-scroll {
+    max-height: 260px;
+    overflow-y: auto;
+    margin-top: 8px;
+}
+
+.correlation-scroll::-webkit-scrollbar {
+    width: 6px;
+}
+
+.correlation-scroll::-webkit-scrollbar-thumb {
+    background: #3b82f6;
+    border-radius: 4px;
+}
+
+.correlation-scroll::-webkit-scrollbar-track {
+    background: #020617;
+}
+
+/* Anomaly Detection */
+.anomaly-card {
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 12px;
+    background: #020617;
+}
+
+.anomaly-wrapper {
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 20px;
+    background: #020617;
+}
+
+.anomaly-title {
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.anomaly-metrics {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.anomaly-metric {
+    text-align: center;
+}
+
+.metric-label {
+    display: block;
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+.metric-value {
+    font-size: 28px;
+    font-weight: 700;
+    color: #38bdf8;
+}
+
+.anomaly-status {
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.anomaly-status.normal {
+    color: #22c55e;
+}
+
+.anomaly-status.alert {
+    color: #ef4444;
+}
+
+.anomaly-bar {
+    height: 8px;
+    background: #1e293b;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.anomaly-progress {
+    height: 100%;
+    background: #3b82f6;
+    transition: width 0.5s ease;
+}
+
+/* Live Threat Feed */
+.live-feed {
+    max-height: 260px;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.event-row {
+    display: grid;
+    grid-template-columns: 120px 1fr 100px 150px 80px;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 6px;
+    border-bottom: 1px solid #1f2937;
+    font-size: 13px;
+}
+
+.event-row:hover {
+    background: #020617;
+}
+
+.event-ip {
+    word-break: break-all;
+}
+
+.event-action {
+    text-align: center;
+    font-weight: 600;
+}
+
+.allow {
+    color: #22c55e;
+}
+
+.block {
+    color: #ef4444;
+}
+
+.live-feed::-webkit-scrollbar {
+    width: 6px;
+}
+
+.live-feed::-webkit-scrollbar-thumb {
+    background: #3b82f6;
+    border-radius: 4px;
+}
+
+.live-feed::-webkit-scrollbar-track {
+    background: #020617;
+}
+
+.event-header {
+    display: grid;
+    grid-template-columns: 120px 1fr 100px 150px 80px;
+    font-size: 12px;
+    color: #94a3b8;
+    margin-bottom: 6px;
+}
+
+/* Attack intensity */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: #0f172a;
+    border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #3b82f6;
+    border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #60a5fa;
+}

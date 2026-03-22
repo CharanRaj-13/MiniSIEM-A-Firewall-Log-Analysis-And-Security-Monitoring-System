@@ -1,0 +1,159 @@
+/* ---------- Container ---------- */
+.auth-container {
+    height: 100vh;
+    width: 100vw;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #020617;
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* ---------- ✨ Animated Glow ---------- */
+.auth-container::before {
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 500px;
+
+    background: radial-gradient(circle, rgba(34, 197, 94, 0.18), transparent);
+
+    filter: blur(100px);
+
+    animation: moveGlow 10s infinite alternate ease-in-out;
+}
+
+@keyframes moveGlow {
+    from {
+        transform: translate(-20%, -20%);
+    }
+
+    to {
+        transform: translate(20%, 20%);
+    }
+}
+
+/* ---------- 📡 Grid ---------- */
+.auth-container::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image:
+        linear-gradient(rgba(34, 197, 94, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(34, 197, 94, 0.04) 1px, transparent 1px);
+
+    background-size: 60px 60px;
+
+    pointer-events: none;
+}
+
+/* ---------- ⚡ Data Lines ---------- */
+.data-lines {
+    position: absolute;
+    inset: 0;
+
+    z-index: 0;
+    pointer-events: none;
+}
+
+.data-lines::before {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 100%;
+
+    background: repeating-linear-gradient(90deg,
+            transparent,
+            transparent 12px,
+            rgba(34, 197, 94, 0.06) 12px,
+            rgba(34, 197, 94, 0.06) 14px);
+
+    animation: flow 8s linear infinite;
+}
+
+@keyframes flow {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-200px);
+    }
+}
+
+/* ---------- Card ---------- */
+.auth-card {
+    position: relative;
+    z-index: 2;
+
+    width: 360px;
+    padding: 35px;
+
+    border-radius: 16px;
+
+    background: rgba(15, 23, 42, 0.7);
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(34, 197, 94, 0.15);
+
+    box-shadow: 0 0 30px rgba(34, 197, 94, 0.1);
+
+    text-align: center;
+}
+
+/* ---------- Title ---------- */
+.auth-card h2 {
+    color: #22c55e;
+    margin-bottom: 6px;
+    text-shadow: 0 0 10px rgba(34, 197, 94, 0.6);
+}
+
+/* ---------- Subtitle ---------- */
+.auth-subtitle {
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 18px;
+}
+
+/* ---------- Inputs ---------- */
+.auth-card input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+
+    border-radius: 10px;
+    border: none;
+
+    background: rgba(31, 41, 55, 0.8);
+    color: white;
+}
+
+/* ---------- Button ---------- */
+.auth-card button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+
+    border-radius: 10px;
+    border: none;
+
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: white;
+    font-weight: bold;
+}
+
+/* ---------- Switch ---------- */
+.auth-switch {
+    margin-top: 14px;
+    font-size: 14px;
+}
+
+.auth-switch span {
+    color: #38bdf8;
+    cursor: pointer;
+}
